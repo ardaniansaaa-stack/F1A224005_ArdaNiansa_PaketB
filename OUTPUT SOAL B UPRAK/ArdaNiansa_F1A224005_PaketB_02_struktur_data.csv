@@ -1,0 +1,6 @@
+"Variabel","Tipe_Data"
+"CustomerID","integer"
+"Gender","character"
+"Age","integer"
+"Annual.Income..k..","integer"
+"Spending.Score..1.100.","integer"
